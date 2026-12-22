@@ -1,0 +1,6 @@
+streamlit>=1.32
+pypdf>=4.0
+python-docx>=1.1
+requests>=2.31
+Pillow>=11.0
+pytesseract>=0.3.13
